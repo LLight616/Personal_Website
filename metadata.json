@@ -1,0 +1,6 @@
+{
+  "name": "Rohan Dhungel",
+  "description": "Dual-mode portfolio and personal media hub for Rohan Dhungel — CAD engineering, Python/NumPy machine learning, aerospace EDL research, policy advocacy, and curated watchlist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
